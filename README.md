@@ -96,6 +96,8 @@ A practical 8-week plan for someone studying part-time (about 8–10 hours a wee
 3. **New architecture items:** SSE, gMSAs, out-of-band management, and Zero Trust device posture.
 4. **New attack surfaces:** public code repositories, public object storage, and LLMs.
 
+- [SY0-701 to SY0-801 in five decisions](https://github.com/yingjieapple2026-tech/2027-cert-blueprint-checklists/blob/main/practice/sy0-801-transition-drill.md): practice change management (1.2) and data handling (3.3) at a film festival with worked answers for learners switching to SY0-801.
+
 If you are booked for SY0-701, remember that the English version retires on **June 11, 2027**.
 
 ## Official & Free Study Resources
