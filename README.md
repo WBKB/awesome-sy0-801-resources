@@ -104,6 +104,7 @@ If you are booked for SY0-701, remember that the English version retires on **Ju
 - [Professor Messer: free Security+ training](https://www.professormesser.com/security-plus/): free video courses and study groups. Check which videos cover SY0-801 specifically.
 - [Professor Messer on YouTube](https://www.youtube.com/@professormesser): free course playlists.
 - [CompTIA training and certification blog](https://www.comptia.org/blog/): official announcements on version changes and retirement dates.
+- [CertRidge SY0-801 practice questions](https://certridge.com/certifications/comptia-security-plus-sy0-801/practice-questions): 15 free original questions with an explanation for every option, covering the SY0-801 objectives; the full question bank is paid.
 
 ## Frameworks, Standards & Threat Intelligence
 
